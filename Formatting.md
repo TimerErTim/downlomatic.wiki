@@ -8,12 +8,15 @@ These identifiers get replaced with their according meaning for each individual 
 
 These are all identifiers:
 
+- **/N**: the general name/title of the video
 - **/S**: the name of the series
 - **/s**: the number of the season
-- **/E**: the name of the episode
 - **/e**: the number of the episode
-- **/L**: the main target audience language of the episode
+- **/L**: the main audience language of the episode
+- **/A**: the spoken (audio) language of the episode
+- **/V**: the subtitle (video) language of the episode
 - **/T**: the type of translation
+- **/y**: the release year
 
 If those identifiers are found in the given expression, they are
 replaced by their respective meaning. Identifiers do not always have a value. Depending
@@ -51,5 +54,5 @@ being removed.
 In each of these segments you can make use of negative identifiers. Negative identifiers make
 the segment they are in only visible if there exists no value for them.
 They can be created by putting a "!" directly after "/" of each identifier. For
-example `/[S/sE/e/]/[/!sEpisode /E]` would create "Episode 1" for the first Episode which doesn't have a
+example `/[S/sE/e/]/[/!sEpisode /e]` would create "Episode 1" for the first Episode which doesn't have a
 season number. If it has one, it creates "S1E1" (assuming it's the first season).
