@@ -54,9 +54,10 @@ being removed.
 In each of these segments you can make use of negative identifiers. Negative identifiers make
 the segment they are in only visible if there exists no value for them.
 They can be created by putting a "!" directly after "/" of each identifier. For
-example `/[S/sE/e/]/[/!sEpisode /e]` would create "Episode 1" for the first Episode which doesn't have a
+example `/[S/sN/e/]/[/!sEpisode /e]` would create "Episode 1" for the first Episode which doesn't have a
 season number. If it has one, it creates "S1E1" (assuming it's the first season).
 
 Positive identifiers are the counterpart to negative identifiers: They make the segment visible
 only if there exists a value for them. It should be noted, that these don't display the according value,
-unlike the normal identifier does.
+unlike the normal identifier does. They are written like negative identifiers but the "!" is replaced by
+a "?". For example the title identifier: /T, /!T, /?T
